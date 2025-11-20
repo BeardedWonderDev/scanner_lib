@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0",
+  "artifacts": {
+    "InateckScannerCMDBinary": {
+      "version": "${VERSION}",
+      "type": "dynamicLibrary",
+      "variants": [
+        {"path": "macos-arm64/libinateck_scanner_cmd.dylib", "supportedTriples": ["arm64-apple-macosx"]},
+        {"path": "macos-x86_64/libinateck_scanner_cmd.dylib", "supportedTriples": ["x86_64-apple-macosx"]},
+        {"path": "linux-x86_64/libinateck_scanner_cmd.so", "supportedTriples": ["x86_64-unknown-linux-gnu"]},
+        {"path": "linux-aarch64/libinateck_scanner_cmd.so", "supportedTriples": ["aarch64-unknown-linux-gnu"]},
+        {"path": "linux-armv7/libinateck_scanner_cmd.so", "supportedTriples": ["armv7-unknown-linux-gnueabihf"]},
+        {"path": "linux-i686/libinateck_scanner_cmd.so", "supportedTriples": ["i686-unknown-linux-gnu"]},
+        {"path": "windows-x86_64/inateck_scanner_cmd.dll", "supportedTriples": ["x86_64-pc-windows-msvc"]},
+        {"path": "windows-i686/inateck_scanner_cmd.dll", "supportedTriples": ["i686-pc-windows-msvc"]}
+      ]
+    }
+  }
+}

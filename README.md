@@ -37,3 +37,16 @@ This library includes Bluetooth search, connection, data transmission, and other
 ### [Parsing Library (without Bluetooth functionality)](https://docs.inateck.com/scanner-sdk-en/cmd/desktop/)
 This library includes functions for parsing data returned by devices. Users can use this library to parse data returned by devices. Users need to implement Bluetooth search, connection, data transmission, and other functions themselves.
 
+## Building Swift binary artifacts
+
+Binary artifacts are no longer committed to the repository. To package the SwiftPM artifact bundles locally:
+
+1. Download the BLE and CMD SDK archives (zip or tar.gz) and unpack them into `vendor/ble` and `vendor/cmd` using the helper script:
+   ```bash
+   ./scripts/download_sdk.sh ble <BLE_ARCHIVE_URL> vendor
+   ./scripts/download_sdk.sh cmd <CMD_ARCHIVE_URL> vendor
+   ```
+2. Run `make artifacts ARTIFACT_VERSION=<version>` to generate `dist/ScannerBLE.artifactbundle` and `dist/ScannerCMD.artifactbundle`.
+
+You can also trigger the `Build scanner binaries` GitHub Actions workflow (`workflow_dispatch`) to download SDK archives and publish the bundled artifacts as workflow outputs.
+
